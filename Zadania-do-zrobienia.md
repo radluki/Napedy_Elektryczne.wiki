@@ -1,3 +1,5 @@
+ZROBIONE
+
 "Dla prób obciążenia należy wykreślić I, nt oraz cos(fi) w funkcji P"
 jeżeli nie zrobiono, to proszę skorzystać z poniższych danych:
 
